@@ -29,7 +29,8 @@ Admin (Staff Member):
 - Send Notification (via WhatsApp)
 
   
-<img src="..docs/images/use-case-diagram.jpeg" width="600">
+![use-case-diagram](https://github.com/user-attachments/assets/8d3b93e6-2110-40d3-b49a-2a44718e1b76)
+
 
 ## UC1 – View Monthly Calendar
 
