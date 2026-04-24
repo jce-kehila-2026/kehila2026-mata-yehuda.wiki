@@ -2,12 +2,11 @@
 
 ---
 
+<img src="https://github.com/user-attachments/assets/a4b0319d-bc7d-47a9-a129-1fb509bd1826" width="800"/>
 
 # Presentation Layer
 
 The Presentation Layer manages all user interactions. It displays pages, captures user input, and shows feedback or errors.
-
-<img src="https://github.com/user-attachments/assets/a4b0319d-bc7d-47a9-a129-1fb509bd1826" width="800"/>
 
 ## Key Components:
 
