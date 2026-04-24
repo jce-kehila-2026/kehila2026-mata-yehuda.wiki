@@ -25,11 +25,12 @@ The Service Layer handles the application logic and coordinates the system proce
 ## Key Components:
 
 - AuthService  
-- CourseService  
-- RegistrationService  
-- PaymentService  
-- AttendanceService  
-- AdminService   
+- Login Use Case  
+- Register to course  
+- Payment process   
+- Cancel Unpaid Registration  
+- AttendanceService
+- Admin managment 
 
 # Business Rules
 
