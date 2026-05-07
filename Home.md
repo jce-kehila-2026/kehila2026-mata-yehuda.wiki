@@ -33,11 +33,11 @@ They are interested in developing a modern, elegant, and user-friendly website t
   * Upload and update images
   * Add new activities and classes
   * Edit existing activity and class information
-* Content management should be simple and not require advanced technical knowledge
+  * Content management should be simple and not require advanced technical knowledge
 
 ### Payments
 
-* The website will integrate with a credit card payment API
+* The website will integrate with a credit card payment API, bit with the organization number and PayPal 
 * This will allow users to make secure online payments for:
 
   * Classes
