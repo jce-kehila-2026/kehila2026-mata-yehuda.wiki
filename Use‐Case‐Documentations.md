@@ -67,6 +67,7 @@ Admin (Staff Member):
 ## UC3 – Manage Activities
 
 **Primary Actor:** Staff Member.
+
 **Preconditions:** The Staff Member is authorized.  
 **Postconditions:** Activities are updated in the system.
 
