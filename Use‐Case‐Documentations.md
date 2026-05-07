@@ -37,7 +37,6 @@ Staff Member:
 - Send notification 
 
 ## Use Case Diagram
-
 <img width="1052" height="1600" alt="WhatsApp Image 2026-05-07 at 17 52 15" src="https://github.com/user-attachments/assets/dc1a7393-1ac9-4b40-a124-02adc6df298d" />
 
 
