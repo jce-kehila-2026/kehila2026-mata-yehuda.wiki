@@ -37,7 +37,7 @@ Staff Member:
 - Send notification 
 
   
-![use-case-diagram](https://github.com/user-attachments/assets/8d3b93e6-2110-40d3-b49a-2a44718e1b76)
+![use-case-diagram]("C:\Users\sojou\Downloads\WhatsApp Image 2026-05-07 at 17.52.15.jpeg")
 
 
 ## UC1 – View Monthly Calendar
