@@ -1,27 +1,25 @@
 ## System Actors
 
-1. **Visitor / Participant** – A user who browses activities and registers for events without creating an account.
+1. **User** – A user who browses activities and registers for events without creating an account.
 
-2. **Admin (Staff Member)** – A staff member of the association who manages activities and registrations.
+2. **Staff Member** – A staff member of the association who manages activities and registrations.
 
-3. **External Payment System** – A third-party payment service that processes online payments for paid activities.
+3. **External Payment Systems** – A third-party payment service that processes online payments for paid activities.
 
 4. **DB** - External Data Storage Service
-
-5. **WhatsApp API** – External messaging service for sending confirmations / reminders / updates.
 
 
 ## Use-Case UML
 
 The system includes the following main use cases:
 
-Participant (Visitor):
+User:
 - View Activities / View Monthly Calendar
 - View Activity Details
 - Register for Activity
 - Pay by Credit Card (for paid activities)
 
-Admin (Staff Member):
+Staff Member:
 - Manage Activities
 - View and Manage Registrations
 - Check Attendance
