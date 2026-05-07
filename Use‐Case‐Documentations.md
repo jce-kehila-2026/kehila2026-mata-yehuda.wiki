@@ -66,13 +66,13 @@ Admin (Staff Member):
 
 ## UC3 – Manage Activities
 
-**Primary Actor:** Admin  
-**Preconditions:** The admin is authorized.  
+**Primary Actor:** Staff Member 
+**Preconditions:** The Staff Member is authorized.  
 **Postconditions:** Activities are updated in the system.
 
 ### Basic Flow:
-1. The admin opens the management panel.
-2. The admin creates, edits, or deletes an activity.
+1. The Staff Member opens the management panel.
+2. The Staff Member creates, edits, or deletes an activity.
 3. The system validates the data.
 4. The system saves changes and updates the calendar.
 
