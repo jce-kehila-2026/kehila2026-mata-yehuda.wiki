@@ -62,19 +62,26 @@ Staff Member:
 ### Exception Flows:
 - If there are no activities in the selected month, the system displays a "No activities available" message .
 
-## UC2 – Pay by Credit Card
+## UC2 – Payments
+**Primary Actor: User
+**Supporting Actor: External Payment System
+**Preconditions: A pending registration exists.
+**Postconditions: Payment status is updated.
 
-**Primary Actor:** User  
-**Supporting Actor:** External Payment System  
-**Preconditions:** A pending registration exists.  
-**Postconditions:** Payment status is updated.
 
 ### Basic Flow:
-1. The system redirects the user to the external payment service.
-2. The user enters credit card details.
-3. The payment service processes the transaction.
-4. The payment result is returned to the Data Base system.
-5. The system updates the registration status accordingly.
+1. The user chooses a payment method.
+2. The system redirects the user to the selected payment service.
+3. The user enters the required payment details.
+4. The payment service processes the transaction.
+5. The payment result is returned to the database system.
+6. The system updates the registration status accordingly.
+
+### Extensions:
+**UC2.1 – Pay with Credit Card
+**UC2.2 – Pay with PayPal
+**UC2.3 – Pay with Bit
+**UC2.4 – Pay with Cash
 
 ### Exception Flows:
 - If payment fails, the system displays an error message.
@@ -95,7 +102,7 @@ Staff Member:
 ### Exception Flows:
 - If invalid data is entered, the system displays an error message.
 
-## UC4 – View Activity Registration
+## UC4 – Manage Activity Registration
 **Primary Actor:** Staff Member
 **Supporting Actors:** DB
 **Preconditions:** Staff Member is authorized (logged in). Activities exist.
