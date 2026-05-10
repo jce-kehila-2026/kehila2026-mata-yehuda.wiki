@@ -78,10 +78,10 @@ Staff Member:
 6. The system updates the registration status accordingly.
 
 ### Extensions:
-**UC2.1 – Pay with Credit Card
-**UC2.2 – Pay with PayPal
-**UC2.3 – Pay with Bit
-**UC2.4 – Pay with Cash
+1. UC2.1 – Pay with Credit Card
+2. UC2.2 – Pay with PayPal
+3. UC2.3 – Pay with Bit
+4. UC2.4 – Pay with Cash
 
 ### Exception Flows:
 - If payment fails, the system displays an error message.
