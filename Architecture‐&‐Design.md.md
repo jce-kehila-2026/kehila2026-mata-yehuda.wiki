@@ -2,67 +2,91 @@
 
 ---
 
+# Architecture Design
+
 <img width="1024" height="1536" alt="ChatGPT Image May 9, 2026, 06_47_36 PM (4)" src="https://github.com/user-attachments/assets/105d941e-cb05-47da-80b7-556fe46ba535" />
 
 
-# Presentation Layer
+## 1. Presentation Layer (UI / Screens)
 
-The Presentation Layer manages all user interactions. It displays pages, captures user input, and shows feedback or errors.
+This layer contains all the screens that the users interact with.
 
-## Key Components:
+### Public Users (No Login)
+- Courses Page
+- Course Details Page
+- Registration Page
+- Payment Page
 
-- Login Screen  
-- Courses Page  
-- Course Details  
-- Registration Page  
-- Payment Page  
-- Admin Dashboard  
-- Instructor Attendance Page  
+### Staff / Employees
+- Admin Dashboard
+- Courses Management
+- Registrations Management
+- Participant Information Form
+- Attendance Management
+- Messages / SMS
 
-# Service Layer
+### Instructors / Course Leaders
+- My Courses
+- Attendance Page
 
-The Service Layer handles the application logic and coordinates the system processes. It receives requests from the UI and interacts with the database.
+### Volunteers
+- Volunteer Dashboard
+- Availability
+- My Requests / Matches
 
-## Key Components:
+### Public Home Help
+- Home Help Request Page
 
-- AuthService  
-- Login Use Case  
-- Register to course  
-- Payment process   
-- Cancel Unpaid Registration  
+
+## 2. Service Layer  
+Business Logic + Data Access
+
+This layer contains the main services of the system.
+
+### Main Services
+- AuthService
+- CourseService
+- RegistrationService
+- PaymentService
+- ParticipantService
 - AttendanceService
-- Admin managment 
+- VolunteerService
+- HomeHelpService
+- MatchingService
+- MessageService
+- AdminService
 
-# Business Rules
 
-The Business Rules define the logic and constraints of the system.
+## Business Rules
 
-## Key Components:
+- Registrations remain pending until staff approval.
+- Cash payments are completed on the activity day.
+- Users can cancel up to 48 hours before the activity.
+- Volunteers are matched based on preferences and availability.
+- Partial matching is used if no exact match is found.
+- Instructors can access only their assigned activities.
 
-- Regular users log in with standard credentials  
-- Staff members log in using a special password  
-- If payment method is credit card → registration is confirmed  
-- If payment method is cash → registration is reserved temporarily  
-- If payment is not completed before the registration deadline → registration is cancelled  
-- Course attendance is managed by the instructor  
 
-# Data Layer
+## Data Access Layer (Repositories)
 
-The Data Layer is responsible for storing and retrieving system data, as well as communicating with external services.
+This layer stores and retrieves data from the database.
 
-## Key Components:
+### Repositories
+- UserRepository
+- CourseRepository
+- RegistrationRepository
+- PaymentRepository
+- ParticipantRepository
+- AttendanceRepository
+- VolunteerRepository
+- HomeHelpRepository
+- MessageRepository
+- LogRepository
 
-- Users  
-- Courses  
-- Registrations  
-- Payments  
-- Attendance  
-- Categories  
-- Images  
-- Messages / Notifications  
 
-### External APIs:
-- Payment API  
-- SMS / Notification API  
+## 3. Data Source Layer
+
+The system uses a database to store all system information, including users, courses, registrations, payments, attendance, volunteers, home-help requests, messages, and logs.
+
 
 ![Architecture Diagram](https://github.com/user-attachments/assets/b085f045-ab6d-41b4-ad3a-0fffe9880c1f)
