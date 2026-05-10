@@ -1,20 +1,10 @@
-# Risk Assessment Table
+<h1 style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">Risk Management</h1>
+Priority | Description of Risk | Risk Type | Possible Impact | Probability (%) | Impact (L/M/H/VH) | Risk Code | Mitigation / Contingency Plan
+-- | -- | -- | -- | -- | -- | -- | --
+1 | Client changes requirements during development | Business | Delays and redesign of parts of the system | 70% | H | 2 | Flexible system design and regular meetings with the client
+2 | Incorrect database design requires redesign | Product | Database structure may need major changes during development | 50% | H | 2 | Review and validate database relationships before implementation
+3 | Difficulty implementing volunteer matching | Product | Matching feature may not work accurately | 60% | H | 2 | Start with a simple matching algorithm and improve it gradually
+4 | Connection failure during registration | Technological | Registration process may fail or stop unexpectedly | 50% | H | 2 | Save registration status and allow the user to retry the registration process
+5 | Unauthorized access to staff pages | Technological | Sensitive participant or staff information may be exposed | 30% | VH | 2 | Use authentication and role-based access control
+6 | Data loss / database failure | Technological | Loss of registrations, attendance, or payment data | 20% | VH | 3 | Perform regular database backups and validate saved data
 
-| # | Description / Impact | Probability (%) | Impact | Risk Code | Mitigation Plan / Contingency Plan | Status |
-|---|---|---|---|---|---|---|
-| 1 | Activities may not appear correctly in the monthly calendar | 30 | Medium | R1 | Test calendar rendering with different dates and activity types | Open |
-| 2 | Users may register for activities that are already full | 40 | High | R2 | Add capacity validation before confirming registration | Open |
-| 3 | Payment process may fail when using Credit Card, PayPal, or Bit | 35 | High | R3 | Use sandbox testing and display retry/error messages | Open |
-| 4 | Cash payments may not be updated correctly by staff members | 25 | Medium | R4 | Add manual payment confirmation and validation checks | Open |
-| 5 | Users may accidentally cancel their registration | 20 | Medium | R5 | Add confirmation message before cancellation | Open |
-| 6 | Unauthorized users may try to access the staff panel | 30 | High | R6 | Implement secure staff login and session validation | Open |
-| 7 | Incorrect statistics may be displayed due to invalid data filtering | 25 | Medium | R7 | Validate filters and test statistics calculations with sample data | Open |
-| 8 | Staff members may accidentally delete or modify activities incorrectly | 30 | High | R8 | Add confirmation dialogs and activity edit logs | Open |
-| 9 | Notifications may not reach users due to API/service issues | 25 | Medium | R9 | Add retry mechanism and manual resend option | Open |
-| 10 | Attendance records may not save correctly | 20 | Medium | R10 | Validate attendance updates before saving to the database | Open |
-
-# Monitoring & Review
-
-- Weekly review of high-risk items  
-- Monthly review of medium-risk items  
-- Immediate review upon incident occurrence
