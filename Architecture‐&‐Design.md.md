@@ -1,8 +1,9 @@
----
-
----
-
 # Architecture Design
+
+---
+
+---
+
 
 <img width="1024" height="1536" alt="ChatGPT Image May 9, 2026, 06_47_36 PM (4)" src="https://github.com/user-attachments/assets/105d941e-cb05-47da-80b7-556fe46ba535" />
 
