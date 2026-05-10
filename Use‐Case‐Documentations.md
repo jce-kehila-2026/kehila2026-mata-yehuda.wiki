@@ -67,10 +67,10 @@ Volunteer:
 - If there are no activities in the selected month, the system displays a "No activities available" message .
 
 ## UC2 – Payments
-**Primary Actor: User
-**Supporting Actor: External Payment System
-**Preconditions: A pending registration exists.
-**Postconditions: Payment status is updated.
+**Primary Actor:** User
+**Supporting Actor:** External Payment System
+**Preconditions:** A pending registration exists.
+**Postconditions:** Payment status is updated.
 
 
 ### Basic Flow:
