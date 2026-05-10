@@ -37,13 +37,16 @@ Staff Member:
 - Send notification 
 
 ## Use Case Diagram
-<img width="1052" height="1600" alt="WhatsApp Image 2026-05-07 at 17 52 15" src="https://github.com/user-attachments/assets/dc1a7393-1ac9-4b40-a124-02adc6df298d" />
+[Copy of Blank diagram.pdf](https://github.com/user-attachments/files/27566871/Copy.of.Blank.diagram.pdf)
+
 
 ## UC1 – View Monthly Calendar
 
 **Primary Actor:** User  
 **Preconditions:** The website is available.  
 **Postconditions:** The monthly calendar is displayed.
+[Copy of Blank diagram.pdf](https://github.com/user-attachments/files/27566871/Copy.of.Blank.diagram.pdf)
+
 
 ### Basic Flow:
 1. The user clicks the Calendar button.
