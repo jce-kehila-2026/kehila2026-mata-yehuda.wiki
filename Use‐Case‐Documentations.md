@@ -50,8 +50,6 @@ Volunteer:
 <img width="513" height="693" alt="צילום מסך 5786-08-23 ב-16 20 47" src="https://github.com/user-attachments/assets/cd654bb8-1775-48f4-9e78-8db9229e9c00" />
 
 
-
-
 ## UC1 – View Monthly Calendar
 
 **Primary Actor:** User  
