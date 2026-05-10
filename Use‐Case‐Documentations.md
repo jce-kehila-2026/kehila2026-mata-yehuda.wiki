@@ -39,6 +39,12 @@ Staff Member:
 - Check attendance 
 - View statistics 
 
+Volunteer:
+- Register as Volunteer 
+- Select Help types
+- Set Availability
+- Select Languages
+
 ## Use Case Diagram
 
 <img width="513" height="693" alt="צילום מסך 5786-08-23 ב-16 20 47" src="https://github.com/user-attachments/assets/cd654bb8-1775-48f4-9e78-8db9229e9c00" />
