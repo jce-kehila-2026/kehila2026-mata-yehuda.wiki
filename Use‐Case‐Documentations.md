@@ -37,7 +37,8 @@ Staff Member:
 - Send notification 
 
 ## Use Case Diagram
-[Copy of Blank diagram.pdf](https://github.com/user-attachments/files/27566871/Copy.of.Blank.diagram.pdf)
+<img width="585" height="691" alt="Screenshot 2026-05-10 144026" src="https://github.com/user-attachments/assets/f39a19a6-2faa-4d3c-b97a-ecb06ab68036" />
+
 
 
 ## UC1 – View Monthly Calendar
