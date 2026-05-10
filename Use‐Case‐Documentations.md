@@ -15,29 +15,32 @@ The system includes the following main use cases:
 
 User:
 - View Activities 
-- View Monthly Callender
+- View Monthly Calender
 - Send Request
 - Register to Activities
-- Pay by Credit Card 
-- Pay by PayPal
-- Pay by Bit
-- Pay Cash
+- Payments extends : 
+   - Pay by Credit Card 
+   - Pay by PayPal
+   - Pay by Bit
+   - Pay Cash
 - Cancel the registration 
 
 Staff Member:
 - Staff login 
 - View requests 
-- View statistics 
-- View cancelled registration 
-- Manage activities 
+- Manage cancelled registration 
+- Manage activities extends : 
+   - Send notification 
+   includes : 
+   - update monthly calendar 
 - Add staff member
 - Filter the data
-- View activity registration 
+- Manage activity registration 
 - Check attendance 
-- Send notification 
+- View statistics 
 
 ## Use Case Diagram
-<img width="585" height="691" alt="Screenshot 2026-05-10 144026" src="https://github.com/user-attachments/assets/f39a19a6-2faa-4d3c-b97a-ecb06ab68036" />
+[83ba48cd-453f-4f8e-8df6-dc60853389d5.pdf](https://github.com/user-attachments/files/27568052/83ba48cd-453f-4f8e-8df6-dc60853389d5.pdf)
 
 
 
