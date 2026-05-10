@@ -1,1 +1,1 @@
-<img width="1255" height="389" alt="image" src="https://github.com/user-attachments/assets/e4d9aa69-e7cb-44f6-bc14-0c5e66423ba9" />
+<img width="1256" height="406" alt="צילום מסך 5786-08-23 ב-17 23 56" src="https://github.com/user-attachments/assets/ef3d6924-5067-46e6-b690-89df1cc0d35e" />
