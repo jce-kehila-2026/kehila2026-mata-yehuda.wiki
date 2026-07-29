@@ -1,52 +1,81 @@
-Welcome to the kehila2026-team wiki!
+# Kehila 2026 – Mata Yehuda Management System
 
-## we are team 6
-- raneen kharma
-- widad rajabi 
-- sujood totah
-- doha abd elnabi
+Welcome to the official documentation for the Mata Yehuda Community Management System.
 
-## About the Organization and the Website
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ee2dd64e-1649-497b-8f6d-f6505385cf6b" width="700">
+</p>
 
-The organization operates within the community and offers a wide range of daily activities, classes, and programs.
-They are interested in developing a modern, elegant, and user-friendly website that accurately represents all the activities and services provided by the organization.
+This Wiki contains the documentation required for operating, maintaining, and extending the system after the project handover.
 
-### Website Goals
+---
 
-* Present the organization, its values, and its community work
-* Display all available classes and activities in a clear and organized manner
-* Allow users to register easily for classes and daily activities
+## The team 
 
-### Registration and Participant Management
+- Raneen Kharma
+- Widad Rajabi
+- Sujood Totah
+- Doha Abd Elnabi
 
-* Enable online registration for classes and activities
-* Allow the organization to:
+---
 
-  * View who has registered
-  * Track who has not registered
-  * Manage participant lists efficiently and clearly
+# About the Project
 
-### Content Management
+The Mata Yehuda Management System is a web application developed for Mata Yehuda Community Organization.
 
-* The organization requires the ability to:
+The system helps administrators efficiently manage community activities, participants, staff members, schedules, payments, donations, notifications, and reports through a modern and user-friendly interface.
 
-  * Upload and update images
-  * Add new activities and classes
-  * Edit existing activity and class information
-  * Content management should be simple and not require advanced technical knowledge
+---
 
-### Payments
+# Main Features
 
-* The website will integrate with a credit card payment API, bit with the organization number and PayPal 
-* This will allow users to make secure online payments for:
+- Activity Management
+- Participant Management
+- Staff Management
+- Registration Management
+- Payment Management
+- Donation Management
+- Push Notifications
+- Day Center Schedule Management
+- Reports and Statistics
 
-  * Classes
-  * Daily activities
-  * Special events
+---
 
+# Technologies
 
+- React (Vite)
+- JavaScript
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Cloud Messaging (FCM)
+- Node.js
+- Express
+- Render Hosting
 
+---
 
+# Documentation
 
+The following documentation is available:
 
+- Installation Guide
+- Administrator Guide
+- User Guide
+- Technical Overview
+- FAQ & Troubleshooting
 
+---
+
+# Project Links
+
+### Production Website
+
+https://matayehuda-frontend.onrender.com
+
+### GitHub Repository
+
+https://github.com/jce-kehila-2026/kehila2026-mata-yehuda
+
+---
+
+Thank you for using the Mata Yehuda Management System.
