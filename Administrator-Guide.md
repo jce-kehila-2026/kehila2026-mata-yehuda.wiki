@@ -12,8 +12,9 @@ After successful authentication, the administrator is redirected to the dashboar
 
 📷 Screenshot:
 (Login Page)
-<img width="1917" height="1036" alt="image" src="https://github.com/user-attachments/assets/652b8dda-14b7-4da8-976e-24202b96cc72" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/652b8dda-14b7-4da8-976e-24202b96cc72" width="700">
+</p>
 
 ---
 
