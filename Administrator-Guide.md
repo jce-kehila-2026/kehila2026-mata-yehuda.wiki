@@ -30,6 +30,27 @@ The dashboard provides quick access to all management modules, including activit
 
 ---
 
+# Supportive Community Dashboard
+
+The Supportive Community Dashboard provides administrators with all the tools required to manage the program.
+
+From this dashboard administrators can:
+
+- Review new join requests.
+- Manage community members.
+- Review volunteer applications.
+- Manage active volunteers.
+- Review service requests.
+- Match volunteers with service requests.
+
+📷 Screenshot:
+(Community Dashboard)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/26e5b459-8341-45c1-88ea-343539b10c25" width="700">
+</p>
+
+---
+
 # Manage Activities
 
 The Activities page allows the administrator to manage all activities offered by the organization.
