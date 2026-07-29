@@ -54,6 +54,33 @@ Users can complete the registration form and submit their request.
 
 ---
 
+# Supportive Community Volunteer
+
+Visitors can volunteer to assist members of the Supportive Community.
+
+Steps:
+
+1. Open the Supportive Community page.
+2. Select **Volunteer Registration**.
+3. Fill in the required information.
+4. Submit the request.
+
+After approval, volunteers may be matched with community service requests.
+
+📷 Screenshot 1:
+(Supportive Community page showing the "Volunteer" button)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/33499c28-752e-42ee-a2fe-c7fbcdc64393" width="700">
+</p>
+
+📷 Screenshot 2:
+(Volunteer Registration Form)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dff4f7d7-6523-4ff9-b832-0f8910dbe2fa" width="700">
+</p>
+
+---
+
 # 60+ Club
 
 Click **"View Activities"** to open the 60+ Club page.
@@ -86,6 +113,27 @@ This page includes:
 (Day Center Page)
 <p align="center">
   <img src="https://github.com/user-attachments/assets/46e382c8-dbc1-4856-a852-b0ddc9abaf2f" width="700">
+</p>
+
+---
+
+# Day Center Volunteer Registration
+
+Visitors who wish to volunteer at the Day Center can submit a volunteer application.
+
+Steps:
+
+1. Open the Day Center page.
+2. Click **Volunteer**.
+3. Complete the application form.
+4. Submit the request.
+
+The organization will review the application and contact the volunteer.
+
+📷 Screenshot:
+(Day Center Volunteer Form)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/db2d1511-8849-4175-8fd3-a328f20429f5" width="700">
 </p>
 
 ---
