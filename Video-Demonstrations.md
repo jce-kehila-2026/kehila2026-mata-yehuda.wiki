@@ -11,11 +11,8 @@ This page contains demonstration videos explaining how to use the system.
 - Contact Us
 
 Video:
+
 https://drive.google.com/file/d/1uV6MYICQpIJjcaNGmZx-l2E-qVS-gEMP/view?usp=drive_link
-
-https://drive.google.com/file/d/1wOSpI3QUhLT-ffB_2onde530B2eowpWv/view?usp=sharing
-
-https://drive.google.com/file/d/168deVAAAAUp3NUQf-9XK9N-JMWCPhYL2/view?usp=sharing
 
 ---
 
@@ -29,4 +26,7 @@ https://drive.google.com/file/d/168deVAAAAUp3NUQf-9XK9N-JMWCPhYL2/view?usp=shari
 - Notifications
 
 Video:
-<رابط الفيديو>
+
+https://drive.google.com/file/d/1wOSpI3QUhLT-ffB_2onde530B2eowpWv/view?usp=sharing
+
+https://drive.google.com/file/d/168deVAAAAUp3NUQf-9XK9N-JMWCPhYL2/view?usp=sharing
