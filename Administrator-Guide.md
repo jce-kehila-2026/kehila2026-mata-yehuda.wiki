@@ -24,8 +24,9 @@ The dashboard provides quick access to all management modules, including activit
 
 📷 Screenshot:
 (Main Dashboard)
-<img width="1917" height="1037" alt="image" src="https://github.com/user-attachments/assets/140a7381-0b83-4114-ba75-996688741754" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/140a7381-0b83-4114-ba75-996688741754" width="700">
+</p>
 
 ---
 
@@ -43,8 +44,9 @@ Available actions:
 
 📷 Screenshot:
 (Activities Management Page)
-<img width="1917" height="1045" alt="image" src="https://github.com/user-attachments/assets/e9974b08-89e3-48d8-bf90-1649482db0b4" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e9974b08-89e3-48d8-bf90-1649482db0b4" width="700">
+</p>
 
 ---
 
@@ -62,8 +64,9 @@ Available actions:
 
 📷 Screenshot:
 (Participants Page)
-<img width="1892" height="1041" alt="image" src="https://github.com/user-attachments/assets/c4f93aaf-5612-4472-9ece-fab5949e85c9" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c4f93aaf-5612-4472-9ece-fab5949e85c9" width="700">
+</p>
 
 ---
 
@@ -80,8 +83,9 @@ Available actions:
 
 📷 Screenshot:
 (Staff Management Page)
-<img width="1917" height="1042" alt="image" src="https://github.com/user-attachments/assets/f114ac21-34ae-485e-ac7e-5802810016f8" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f114ac21-34ae-485e-ac7e-5802810016f8" width="700">
+</p>
 
 ---
 
@@ -98,8 +102,9 @@ Steps:
 
 📷 Screenshot:
 (Notifications Page)
-<img width="1891" height="1037" alt="image" src="https://github.com/user-attachments/assets/a4d20ec9-607a-4926-a721-529c15697168" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a4d20ec9-607a-4926-a721-529c15697168" width="700">
+</p>
 
 ---
 
@@ -115,8 +120,9 @@ Depending on the organization's needs, administrators can:
 
 📷 Screenshot:
 (Donations Page)
-<img width="1892" height="1037" alt="image" src="https://github.com/user-attachments/assets/72a8d61d-6ea3-4637-8be4-d18a86df40d6" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/72a8d61d-6ea3-4637-8be4-d18a86df40d6" width="700">
+</p>
 
 ---
 
@@ -134,8 +140,9 @@ Examples include:
 
 📷 Screenshot:
 (Statistics Dashboard)
-<img width="1892" height="1032" alt="image" src="https://github.com/user-attachments/assets/8aa634f6-ea75-4f24-a681-894ee2303c9a" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8aa634f6-ea75-4f24-a681-894ee2303c9a" width="700">
+</p>
 
 ---
 
