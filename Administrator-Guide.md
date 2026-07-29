@@ -30,27 +30,6 @@ The dashboard provides quick access to all management modules, including activit
 
 ---
 
-# Supportive Community Dashboard
-
-The Supportive Community Dashboard provides administrators with all the tools required to manage the program.
-
-From this dashboard administrators can:
-
-- Review new join requests.
-- Manage community members.
-- Review volunteer applications.
-- Manage active volunteers.
-- Review service requests.
-- Match volunteers with service requests.
-
-📷 Screenshot:
-(Community Dashboard)
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/26e5b459-8341-45c1-88ea-343539b10c25" width="700">
-</p>
-
----
-
 # Manage Activities
 
 The Activities page allows the administrator to manage all activities offered by the organization.
@@ -59,7 +38,7 @@ Available actions:
 
 - Add a new activity
 - Edit an existing activity
-- Delete an activity
+- Archive or delete an activity
 - View activity details
 - Manage participants registered for each activity
 
@@ -79,7 +58,7 @@ Available actions:
 
 - Add a participant
 - Edit participant information
-- Remove a participant
+- Archive or remove a participant
 - Search participants
 - View participant details
 
@@ -163,6 +142,97 @@ Examples include:
 (Statistics Dashboard)
 <p align="center">
   <img src="https://github.com/user-attachments/assets/8aa634f6-ea75-4f24-a681-894ee2303c9a" width="700">
+</p>
+
+---
+
+# Supportive Community Dashboard
+
+The Supportive Community Dashboard provides administrators with all the tools required to manage the program.
+
+From this dashboard administrators can:
+
+- Review new join requests.
+- Manage community members.
+- Review volunteer applications.
+- Manage active volunteers.
+- Review service requests.
+- Match volunteers with service requests.
+
+📷 Screenshot:
+(Community Dashboard)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/26e5b459-8341-45c1-88ea-343539b10c25" width="700">
+</p>
+
+---
+
+## Join Requests
+
+Administrators can review new applications submitted by users who wish to join the Supportive Community.
+
+They can:
+
+- View applicant information.
+- Approve or reject requests.
+
+📷 Screenshot:
+(Join Requests)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a4ef0127-26cb-433b-a43e-6d88891f51b9" width="700">
+</p>
+
+---
+
+## Volunteer Requests
+
+Administrators can review volunteer applications submitted through the website.
+
+They can:
+
+- View applicant information.
+- Approve or reject volunteers.
+
+📷 Screenshot:
+(Volunteer Requests)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f38b2251-0d89-4c7e-bf7b-23d07b549891" width="700">
+</p>
+
+---
+
+## Community Members
+
+Administrators can manage active community members.
+
+Available actions:
+
+- Edit member information.
+- Archive members.
+- Search and filter records.
+
+📷 Screenshot:
+(Community Members)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/37772faa-73c9-407e-ad70-ef28b3c24724" width="700">
+</p>
+
+---
+
+## Service Requests
+
+Administrators can review requests submitted by community members.
+
+They can:
+
+- View request details.
+- Update request status.
+- Assign a volunteer when needed.
+
+📷 Screenshot:
+(Service Requests)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/06874487-96a9-40ac-a064-31187812de1f" width="700">
 </p>
 
 ---
